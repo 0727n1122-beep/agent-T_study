@@ -1,3 +1,5 @@
+// components/UserProfile.tsx
+
 import {useEffect, useState} from "react";
 
 // 1. randomuser API에서 사용자 정보 받아오기
