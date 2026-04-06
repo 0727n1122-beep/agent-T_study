@@ -15,8 +15,8 @@ function TaskList({
   updateTodo,
 }: TaskListProps) {
   return (
-    <div style={{ marginBottom: "20px" }}>
-      <h2>Task List</h2>
+    <div style={{ marginBottom: "20px", fontSize: "15px", color: "grey" }}>
+      <h2>📓Task List</h2>
 
       {todos.length === 0 ? (
         <p>No tasks registered.</p>
